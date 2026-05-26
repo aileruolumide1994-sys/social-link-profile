@@ -1,0 +1,53 @@
+body {
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    border: 1px solid hsl(0, 0%, 12%);
+    width: auto;
+    background-color: hsl(0, 0%, 12%);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+img{
+    margin: 20px;
+    width: 30%;
+}
+.name{
+    font-family: Inter;
+    font-size: 26px;
+    font-weight: 700;
+    color: hsl(0, 0%, 100%);
+    margin: 10px;
+}
+.place{
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 600;
+    color: hsl(75, 94%, 57%);
+}
+p{
+    font-family: Inter;
+    font-size: 13px;
+    font-weight: 500;
+    color: hsl(0, 0%, 100%);
+    margin: 35px;
+}
+.list-card{
+    text-align: center;
+}
+li {
+    list-style: none;
+    margin: 20px;
+    border: 1px solid hsl(0, 0%, 20%);
+    border-radius: 6px;
+    background-color: hsl(0, 0%, 20%);
+    font-size: 14px;
+    font-weight: 600;
+    font-family: Inter;
+    color: hsl(0, 0%, 100%);
+    padding: 13px 90px;
+}
